@@ -1,0 +1,67 @@
+:root {
+    --accent: #FFD479;
+    --font-base: "Roboto", sans-serif;
+    --font-accent: "Bebas-Neue", sans-serif;
+}
+
+
+body {
+    background-color: #1F2A32;
+    color: #FAFAF5;
+    font-family: var(--font-base);
+    font-weight: 300;
+    
+}
+
+a {
+    color: #FAFAF5;
+    text-decoration: underline;
+
+}
+
+/* .title-1 {
+    font-family: var(--font-accent);
+    font-weight: 700;
+    color: var(--accent);
+} */
+
+.container {
+    max-width: 1170px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+    
+}
+
+.container-contact {
+    max-width: 615px;
+}
+
+
+
+/* Button-styles */
+.button {
+    display: inline-block;
+    padding: 18px 25px 15px;
+    border-radius: 7px;
+    width: 214px;
+    background: var(--accent);
+    font-family: var(--font-accent);
+    font-weight: 700;
+    font-size: 19px;
+    letter-spacing: 0.18em;
+    color: #000;
+    line-height: 1;
+    transition: background-color 0.2s ease-in;
+}
+
+.button:hover, 
+.button:active {
+    background-color: #eead22;
+}
+@media (max-width: 800px) {
+    .button {
+        letter-spacing: 0.16em;
+    }
+}
+

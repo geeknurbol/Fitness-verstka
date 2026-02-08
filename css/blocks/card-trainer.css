@@ -1,0 +1,59 @@
+.card-trainer {
+    border-radius: 20px;
+    overflow: hidden;
+    max-width: 268px;
+    box-shadow: 0 4px 15px 0 rgb(0, 0 ,0, 0,2);
+    position: relative;
+    display: block;
+}
+
+.card-trainer::before {
+    opacity: 0;
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, #000 100%);
+}
+
+.card-trainer-name {
+    opacity: 0;
+    position: absolute;
+    top: 70%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: var(--font-accent);
+    font-size: 42px;
+    font-weight: 500;
+    text-align: center;
+    color: white;
+    transition: all 0.2s ease-in;
+}
+.card-trainer:hover .card-trainer-name {
+    opacity: 1;
+    top: 50%;
+}
+
+.card-trainer:hover::before {
+    opacity: 1;
+    transition: all 0.2s ease-in;
+}
+
+
+@media (hover: none) and (pointer: coarse) {
+    .card-trainer-name {
+        opacity: 1;
+        top: 50%;
+    }
+    .card-trainer::before {
+        opacity: 1;
+    }
+}
+
+@media (max-width: 600px) {
+    .card-trainer {
+        border-radius: 10px;
+    }
+}
